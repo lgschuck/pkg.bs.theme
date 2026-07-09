@@ -6,13 +6,14 @@
 #' @export
 run_app <- function() {
 
-  shiny::shinyApp(
-    ui = shiny::page_fluid(
-      theme = my_theme,
-      shiny::h2("Reprex"),
-      shiny::actionButton("btn", "Click")
+  shinyApp(
+    page_navbar(
+      id = 'navbar',
+      theme = spada_theme,
+      title = 'Spada',
+
+      nav_panel('Data')
     ),
     server = function(input, output, session) {}
   )
-
 }
