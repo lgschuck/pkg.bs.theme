@@ -1,0 +1,15 @@
+Package: pkg.bs.theme
+Type: Package
+Title: Reprex for bslib
+Version: 0.0.1
+Authors@R:
+    person("Test", "User", email = "test@test.com", role = c("aut", "cre"))
+Description: Reprex.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports:
+    shiny,
+    bslib
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.0.0
